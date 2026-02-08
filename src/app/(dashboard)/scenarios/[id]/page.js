@@ -21,7 +21,7 @@ import {
     BookOpen,
     Loader2
 } from 'lucide-react';
-import api from '@/lib/api';
+import { useScenarioStore } from '@/stores';
 import styles from './detail.module.css';
 
 // Mock scenarios (same as list page - in production, fetch from API)
@@ -122,6 +122,7 @@ const difficultyColors = {
 export default function ScenarioDetailPage() {
     const params = useParams();
     const router = useRouter();
+    const { setCurrentScenario } = useScenarioStore();
     const [scenario, setScenario] = useState(null);
     const [loading, setLoading] = useState(true);
     const [starting, setStarting] = useState(false);
@@ -141,8 +142,23 @@ export default function ScenarioDetailPage() {
     const handleStartScenario = async () => {
         setStarting(true);
         try {
-            // In production, this would call the API to start a session
-            // await api.post(`/scenarios/${params.id}/start`);
+            // Set the scenario in the store before navigating
+            setCurrentScenario({
+                ...scenario,
+                id: scenario.id,
+                alert_title: scenario.title,
+                alert_description: scenario.description,
+                severity: scenario.difficulty === 'expert' ? 'critical' :
+                    scenario.difficulty === 'advanced' ? 'high' :
+                        scenario.difficulty === 'intermediate' ? 'medium' : 'low',
+                mitre_technique: scenario.mitreTechniques?.[0] || 'T1486',
+                indicators: [
+                    'Suspicious process execution detected',
+                    'Unusual network traffic pattern',
+                    'Potential data exfiltration indicators'
+                ],
+                affected_systems: ['WORKSTATION-01', 'SERVER-DC01', 'FILE-SERVER-02'],
+            });
             router.push('/scenarios/active');
         } catch (err) {
             setError('Failed to start scenario');
