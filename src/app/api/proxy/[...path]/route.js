@@ -12,7 +12,10 @@ const COLAB_BACKEND_URL = process.env.COLAB_BACKEND_URL || 'http://localhost:800
  * Forward request to Colab backend
  */
 async function forwardRequest(request, path) {
-    const url = new URL(`/${path}`, COLAB_BACKEND_URL);
+        // Normalize URLs to prevent double slashes
+    const baseUrl = COLAB_BACKEND_URL.replace(/\/$/, '');
+    const endpoint = path.replace(/^\//, '');
+    const url = new URL(`${baseUrl}/api/${endpoint}`);
 
     // Copy search params
     const searchParams = new URL(request.url).searchParams;
