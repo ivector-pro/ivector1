@@ -1,0 +1,354 @@
+/* Auth Pages Shared Styles */
+
+.authPage {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background */
+.gridBg {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0, 212, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 212, 255, 0.02) 1px, transparent 1px);
+    background-size: 50px 50px;
+    pointer-events: none;
+}
+
+.glowOrb {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Container */
+.authContainer {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    margin-bottom: 32px;
+}
+
+.logoIcon {
+    color: #00d4ff;
+}
+
+.logoText {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.logoI {
+    color: #00d4ff;
+}
+
+.logoDash {
+    color: #8b5cf6;
+    margin: 0 2px;
+}
+
+.logoVector {
+    background: linear-gradient(90deg, #00d4ff, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Card */
+.authCard {
+    width: 100%;
+    background: rgba(26, 26, 46, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 32px;
+}
+
+.cardHeader {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.cardHeader h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.cardHeader p {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Error Alert */
+.errorAlert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    background: rgba(255, 51, 102, 0.1);
+    border: 1px solid rgba(255, 51, 102, 0.2);
+    border-radius: 8px;
+    color: #ff3366;
+    font-size: 0.875rem;
+    margin-bottom: 20px;
+}
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.inputGroup label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #a0a0b0;
+}
+
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputIcon {
+    position: absolute;
+    left: 14px;
+    color: #6b7280;
+    pointer-events: none;
+}
+
+.inputWrapper input {
+    width: 100%;
+    padding: 14px 14px 14px 44px;
+    background: rgba(18, 18, 26, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.inputWrapper input::placeholder {
+    color: #4a4a5a;
+}
+
+.inputWrapper input:focus {
+    outline: none;
+    border-color: #00d4ff;
+    box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.1);
+}
+
+.togglePassword {
+    position: absolute;
+    right: 14px;
+    background: transparent;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+}
+
+.togglePassword:hover {
+    color: #a0a0b0;
+}
+
+/* Submit Button */
+.submitBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #00d4ff 0%, #8b5cf6 100%);
+    border: none;
+    border-radius: 10px;
+    color: #0a0a0f;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+    margin-top: 8px;
+}
+
+.submitBtn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+}
+
+.submitBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid transparent;
+    border-top-color: #0a0a0f;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Footer */
+.cardFooter {
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.cardFooter p {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.cardFooter a {
+    color: #00d4ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.cardFooter a:hover {
+    text-decoration: underline;
+}
+
+/* Demo Notice */
+.demoNotice {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.demoNotice p {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.demoNotice code {
+    background: rgba(0, 212, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #00d4ff;
+}
+
+/* Experience Level Selection (Register) */
+.experienceLevels {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.levelOption {
+    position: relative;
+}
+
+.levelOption input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.levelCard {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    background: rgba(18, 18, 26, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.levelCard:hover {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.levelOption input:checked+.levelCard {
+    border-color: #00d4ff;
+    background: rgba(0, 212, 255, 0.05);
+}
+
+.levelCard span:first-child {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.levelCard span:last-child {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+/* Password Requirements */
+.passwordRequirements {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 8px;
+}
+
+.requirement {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.requirement.met {
+    color: #00ff88;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .authCard {
+        padding: 24px 20px;
+    }
+
+    .experienceLevels {
+        grid-template-columns: 1fr;
+    }
+}

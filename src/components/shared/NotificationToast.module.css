@@ -1,0 +1,100 @@
+.container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    z-index: 500;
+    pointer-events: none;
+}
+
+.toast {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--cyber-card, #1a1a2e);
+    border: 1px solid var(--cyber-border, #2a2a3e);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    min-width: 300px;
+    max-width: 450px;
+    pointer-events: auto;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.success {
+    border-left: 3px solid var(--neon-green, #00ff88);
+}
+
+.success .icon {
+    color: var(--neon-green, #00ff88);
+}
+
+.error {
+    border-left: 3px solid var(--neon-red, #ff3366);
+}
+
+.error .icon {
+    color: var(--neon-red, #ff3366);
+}
+
+.warning {
+    border-left: 3px solid var(--neon-orange, #ff8c00);
+}
+
+.warning .icon {
+    color: var(--neon-orange, #ff8c00);
+}
+
+.info {
+    border-left: 3px solid var(--neon-blue, #00d4ff);
+}
+
+.info .icon {
+    color: var(--neon-blue, #00d4ff);
+}
+
+.icon {
+    flex-shrink: 0;
+}
+
+.message {
+    flex: 1;
+    color: var(--text-primary, #ffffff);
+    font-size: 0.875rem;
+}
+
+.dismissButton {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    color: var(--text-muted, #6b7280);
+    cursor: pointer;
+    transition: color 0.2s, background 0.2s;
+}
+
+.dismissButton:hover {
+    background: var(--cyber-border, #2a2a3e);
+    color: var(--text-primary, #ffffff);
+}

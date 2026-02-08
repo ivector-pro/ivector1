@@ -1,0 +1,61 @@
+.container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-width: 240px;
+}
+
+.fullWidth {
+    width: 100%;
+}
+
+.icon {
+    position: absolute;
+    left: 12px;
+    color: var(--text-muted, #6b7280);
+    pointer-events: none;
+}
+
+.input {
+    width: 100%;
+    padding: 10px 36px 10px 40px;
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    color: var(--text-primary, #ffffff);
+    background: var(--cyber-dark, #12121a);
+    border: 1px solid var(--cyber-border, #2a2a3e);
+    border-radius: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input::placeholder {
+    color: var(--text-muted, #6b7280);
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--neon-blue, #00d4ff);
+    box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.15);
+}
+
+.clearButton {
+    position: absolute;
+    right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    color: var(--text-muted, #6b7280);
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.clearButton:hover {
+    background: var(--cyber-border, #2a2a3e);
+    color: var(--text-primary, #ffffff);
+}

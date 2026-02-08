@@ -1,0 +1,16 @@
+{
+    "icons": [
+        {
+            "src": "/favicon.ico",
+            "sizes": "48x48",
+            "type": "image/x-icon"
+        }
+    ],
+    "name": "I-VECTOR SOC Simulator",
+    "short_name": "I-VECTOR",
+    "description": "Intelligent Virtual Environment for Cyberthreat Training and Operational Response",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0a0a0f",
+    "theme_color": "#00d4ff"
+}

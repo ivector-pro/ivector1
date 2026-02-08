@@ -1,0 +1,127 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 10, 15, 0.85);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 400;
+    animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.modal {
+    background: var(--cyber-card, #1a1a2e);
+    border: 1px solid var(--cyber-border, #2a2a3e);
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    max-height: calc(100vh - 48px);
+    display: flex;
+    flex-direction: column;
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sizes */
+.sm {
+    width: 100%;
+    max-width: 400px;
+}
+
+.md {
+    width: 100%;
+    max-width: 560px;
+}
+
+.lg {
+    width: 100%;
+    max-width: 720px;
+}
+
+.xl {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.full {
+    width: calc(100% - 48px);
+    height: calc(100% - 48px);
+    max-width: none;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--cyber-border, #2a2a3e);
+    flex-shrink: 0;
+}
+
+.title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary, #ffffff);
+    margin: 0;
+}
+
+.closeButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    color: var(--text-muted, #6b7280);
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.closeButton:hover {
+    background: var(--cyber-border, #2a2a3e);
+    color: var(--text-primary, #ffffff);
+}
+
+/* Content */
+.content {
+    padding: 20px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 16px 20px;
+    border-top: 1px solid var(--cyber-border, #2a2a3e);
+    flex-shrink: 0;
+}

@@ -1,0 +1,194 @@
+.section {
+    padding: 120px 0;
+    background: linear-gradient(180deg, transparent 0%, rgba(0, 212, 255, 0.02) 50%, transparent 100%);
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 64px;
+}
+
+.label {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(139, 92, 246, 0.1);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: 9999px;
+    color: #8b5cf6;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #a0a0b0;
+    line-height: 1.7;
+}
+
+/* Tools Grid */
+.toolsGrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.toolCard {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px;
+    background: rgba(26, 26, 46, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+    animation: fadeIn 0.5s ease-out calc(var(--delay)) both;
+    overflow: hidden;
+    cursor: default;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.toolCard:hover {
+    transform: translateY(-4px);
+    border-color: var(--tool-color);
+    background: rgba(26, 26, 46, 0.9);
+}
+
+.toolIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    color: var(--tool-color);
+    margin-bottom: 12px;
+    transition: all 0.3s ease;
+}
+
+.toolCard:hover .toolIcon {
+    background: rgba(255, 255, 255, 0.08);
+    transform: scale(1.1);
+}
+
+.toolInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.toolName {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.toolDesc {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.toolGlow {
+    position: absolute;
+    bottom: -30%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 60%;
+    background: radial-gradient(ellipse, var(--tool-color) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    filter: blur(20px);
+}
+
+.toolCard:hover .toolGlow {
+    opacity: 0.15;
+}
+
+/* Bottom CTA */
+.bottomCta {
+    text-align: center;
+    margin-top: 48px;
+}
+
+.bottomCta p {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .toolsGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 80px 0;
+    }
+
+    .title {
+        font-size: 1.75rem;
+    }
+
+    .toolsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .toolsGrid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .toolCard {
+        padding: 16px 12px;
+    }
+
+    .toolIcon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .toolName {
+        font-size: 0.8rem;
+    }
+
+    .toolDesc {
+        font-size: 0.7rem;
+    }
+}

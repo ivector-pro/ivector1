@@ -1,0 +1,365 @@
+.page {
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.headerContent h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.headerContent p {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.uploadBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #00d4ff 0%, #8b5cf6 100%);
+    border: none;
+    border-radius: 8px;
+    color: #0a0a0f;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.uploadBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+}
+
+/* Stats */
+.statsRow {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.statCard {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    background: rgba(26, 26, 46, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.statCard>div {
+    display: flex;
+    flex-direction: column;
+}
+
+.statValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.statLabel {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+/* Table */
+.tableContainer {
+    background: rgba(26, 26, 46, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.scoreCircle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid;
+    border-radius: 50%;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.filename {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.85rem;
+    color: #00d4ff;
+}
+
+.verdictBadge {
+    display: inline-block;
+    padding: 4px 10px;
+    border: 1px solid;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.family {
+    color: #ff3366;
+    font-weight: 600;
+}
+
+.tags {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    padding: 2px 8px;
+    background: rgba(255, 51, 102, 0.15);
+    border-radius: 4px;
+    font-size: 0.7rem;
+    color: #ff3366;
+}
+
+/* Analysis Detail */
+.analysisDetail {
+    display: flex;
+    flex-direction: column;
+}
+
+.reportHeader {
+    display: flex;
+    gap: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: 20px;
+}
+
+.scoreLarge {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    border: 4px solid;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.scoreNumber {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.scoreOf {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+.fileMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+}
+
+.fileMeta h3 {
+    font-size: 1.1rem;
+    color: #ffffff;
+    margin: 0;
+}
+
+.hash {
+    font-size: 0.75rem;
+    color: #6b7280;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.familyBadge {
+    display: inline-block;
+    width: fit-content;
+    padding: 4px 12px;
+    background: rgba(255, 51, 102, 0.2);
+    border-radius: 6px;
+    color: #ff3366;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+/* Tabs */
+.detailTabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.detailTab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    color: #a0a0b0;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.detailTab:hover {
+    color: #ffffff;
+}
+
+.detailTab.active {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: #00d4ff;
+    color: #00d4ff;
+}
+
+/* Behaviors Tab */
+.behaviorList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.behaviorItem {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    background: rgba(18, 18, 26, 0.8);
+    border-radius: 8px;
+    border-left: 3px solid #6b7280;
+}
+
+.behaviorItem.critical {
+    border-left-color: #ff3366;
+}
+
+.behaviorItem.high {
+    border-left-color: #ff8c00;
+}
+
+.behaviorItem.medium {
+    border-left-color: #ffd700;
+}
+
+.behaviorIcon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    color: #a0a0b0;
+}
+
+.behaviorContent {
+    flex: 1;
+}
+
+.behaviorType {
+    font-size: 0.7rem;
+    color: #6b7280;
+    text-transform: uppercase;
+}
+
+.behaviorContent p {
+    margin: 4px 0 0 0;
+    font-size: 0.9rem;
+    color: #ffffff;
+}
+
+/* Network/Files Tabs */
+.networkTab,
+.filesTab {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.networkItem,
+.fileItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: rgba(18, 18, 26, 0.8);
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.networkItem svg,
+.fileItem svg {
+    color: #00d4ff;
+}
+
+.c2Tag,
+.dnsTag,
+.droppedTag {
+    margin-left: auto;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.c2Tag {
+    background: rgba(255, 51, 102, 0.2);
+    color: #ff3366;
+}
+
+.dnsTag {
+    background: rgba(139, 92, 246, 0.2);
+    color: #8b5cf6;
+}
+
+.droppedTag {
+    background: rgba(255, 140, 0, 0.2);
+    color: #ff8c00;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .statsRow {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reportHeader {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 640px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .statsRow {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,57 @@
+.indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sm .dot {
+    width: 6px;
+    height: 6px;
+}
+
+.sm .label {
+    font-size: 0.7rem;
+}
+
+.md .dot {
+    width: 8px;
+    height: 8px;
+}
+
+.md .label {
+    font-size: 0.75rem;
+}
+
+.lg .dot {
+    width: 10px;
+    height: 10px;
+}
+
+.lg .label {
+    font-size: 0.875rem;
+}
+
+.dot {
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.label {
+    font-weight: 500;
+}
+
+.animated {
+    animation: statusPulse 2s ease-in-out infinite;
+}
+
+@keyframes statusPulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+}

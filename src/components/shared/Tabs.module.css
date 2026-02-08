@@ -1,0 +1,100 @@
+.container {
+    display: inline-flex;
+    background: var(--cyber-dark, #12121a);
+    border: 1px solid var(--cyber-border, #2a2a3e);
+    border-radius: 8px;
+    padding: 4px;
+    gap: 4px;
+}
+
+.fullWidth {
+    display: flex;
+    width: 100%;
+}
+
+.fullWidth .tab {
+    flex: 1;
+}
+
+.tab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-muted, #6b7280);
+    cursor: pointer;
+    transition: color 0.2s, background 0.2s;
+    white-space: nowrap;
+}
+
+.tab:hover:not(:disabled) {
+    color: var(--text-secondary, #a0a0b0);
+}
+
+.tab:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.tab.active {
+    background: var(--cyber-card, #1a1a2e);
+    color: var(--neon-blue, #00d4ff);
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+}
+
+.label {}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 6px;
+    background: var(--neon-red, #ff3366);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border-radius: 9999px;
+}
+
+/* Underline variant */
+.underline {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid var(--cyber-border, #2a2a3e);
+    padding: 0;
+    gap: 0;
+}
+
+.underline .tab {
+    border-radius: 0;
+    padding: 12px 16px;
+    position: relative;
+}
+
+.underline .tab.active {
+    background: transparent;
+}
+
+.underline .tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--neon-blue, #00d4ff);
+}

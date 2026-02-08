@@ -1,0 +1,362 @@
+.page {
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.headerContent h1 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.headerContent p {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.startBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #00d4ff 0%, #8b5cf6 100%);
+    color: #0a0a0f;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.2s;
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+}
+
+.startBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+}
+
+/* Stats Grid */
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.statCard {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: rgba(26, 26, 46, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    transition: all 0.2s;
+}
+
+.statCard:hover {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.statIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.statInfo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.statValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.statLabel {
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.statChange {
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* Content Grid */
+.contentGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+/* Card */
+.card {
+    background: rgba(26, 26, 46, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.cardHeader h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0;
+}
+
+.cardHeader h2 svg {
+    color: #00d4ff;
+}
+
+.viewAll {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.8rem;
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+.viewAll:hover {
+    text-decoration: underline;
+}
+
+/* Alert List */
+.alertList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.alertItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: rgba(18, 18, 26, 0.5);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.alertItem:hover {
+    background: rgba(18, 18, 26, 0.8);
+}
+
+.severityDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.severityDot.critical {
+    background: #ff3366;
+    box-shadow: 0 0 8px rgba(255, 51, 102, 0.5);
+}
+
+.severityDot.high {
+    background: #ff8c00;
+}
+
+.severityDot.medium {
+    background: #ffd700;
+}
+
+.severityDot.low {
+    background: #00d4ff;
+}
+
+.alertInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.alertTitle {
+    display: block;
+    font-size: 0.85rem;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.alertMeta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.alertTime {
+    font-size: 0.7rem;
+    color: #6b7280;
+}
+
+.mitreTag {
+    font-size: 0.65rem;
+    padding: 2px 6px;
+    background: rgba(139, 92, 246, 0.2);
+    color: #8b5cf6;
+    border-radius: 4px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+.alertArrow {
+    color: #6b7280;
+    flex-shrink: 0;
+}
+
+/* Quick Actions */
+.quickActions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.actionCard {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    background: rgba(18, 18, 26, 0.5);
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.actionCard:hover {
+    background: rgba(18, 18, 26, 0.8);
+    transform: translateX(4px);
+}
+
+.actionIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.actionCard span {
+    flex: 1;
+    font-size: 0.85rem;
+    color: #ffffff;
+}
+
+.actionCard svg:last-child {
+    color: #6b7280;
+}
+
+/* Activity Feed */
+.activityFeed {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.activityItem {
+    display: flex;
+    gap: 14px;
+    position: relative;
+}
+
+.activityItem:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 18px;
+    width: 1px;
+    height: calc(100% + 8px);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.activityDot {
+    width: 10px;
+    height: 10px;
+    background: #00d4ff;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+.activityContent {
+    flex: 1;
+}
+
+.activityContent p {
+    font-size: 0.85rem;
+    color: #a0a0b0;
+    margin: 0 0 4px;
+}
+
+.activityContent p strong {
+    color: #ffffff;
+}
+
+.activityContent span {
+    font-size: 0.7rem;
+    color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .statsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contentGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .page {
+        padding: 16px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .statsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .statCard {
+        gap: 12px;
+        padding: 16px;
+    }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "ivector-soc-simulator",
+  "version": "1.0.0",
+  "description": "I-VECTOR: Intelligent Virtual Environment for Cyberthreat Training and Operational Response",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zustand": "^4.5.0",
+    "recharts": "^2.12.0",
+    "lucide-react": "^0.344.0",
+    "framer-motion": "^11.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

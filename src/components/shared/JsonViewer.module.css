@@ -1,0 +1,89 @@
+.container {
+    background: var(--cyber-dark, #12121a);
+    border: 1px solid var(--cyber-border, #2a2a3e);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: var(--cyber-card, #1a1a2e);
+    border-bottom: 1px solid var(--cyber-border, #2a2a3e);
+}
+
+.expandButton {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: transparent;
+    border: none;
+    color: var(--text-secondary, #a0a0b0);
+    font-size: 0.75rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.expandButton:hover {
+    color: var(--text-primary, #ffffff);
+}
+
+.copyButton {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    background: transparent;
+    border: 1px solid var(--cyber-border, #2a2a3e);
+    border-radius: 4px;
+    color: var(--text-muted, #6b7280);
+    font-size: 0.7rem;
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.copyButton:hover {
+    color: var(--neon-green, #00ff88);
+    border-color: var(--neon-green, #00ff88);
+}
+
+.content {
+    margin: 0;
+    padding: 12px;
+    overflow: auto;
+    font-family: var(--font-mono, monospace);
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.bracket {
+    color: var(--text-muted, #6b7280);
+}
+
+.key {
+    color: var(--neon-purple, #8b5cf6);
+}
+
+.colon {
+    color: var(--text-muted, #6b7280);
+}
+
+.string {
+    color: var(--neon-green, #00ff88);
+}
+
+.number {
+    color: var(--neon-orange, #ff8c00);
+}
+
+.boolean {
+    color: var(--neon-blue, #00d4ff);
+}
+
+.null,
+.undefined {
+    color: var(--text-muted, #6b7280);
+    font-style: italic;
+}
