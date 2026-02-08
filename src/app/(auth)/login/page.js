@@ -10,7 +10,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Mail, Lock, Eye, EyeOff, Shield, ChevronRight, AlertCircle } from 'lucide-react';
 import api, { setToken } from '@/lib/api';
-import styles from './auth.module.css';
+import styles from '../auth.module.css';
 
 export default function LoginPage() {
     const router = useRouter();
